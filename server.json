@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bingwalls/bingwalls-mcp",
+  "description": "Daily 4K Microsoft Bing wallpapers, stories, regional feeds, and desktop wallpaper setter via bingwalls.com.",
+  "repository": {
+    "url": "https://github.com/bingwalls/bingwalls-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bingwalls.com/mcp"
+    }
+  ]
+}

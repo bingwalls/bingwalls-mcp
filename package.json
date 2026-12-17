@@ -1,0 +1,45 @@
+{
+  "name": "bingwalls-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for daily 4K Microsoft Bing wallpapers, stories, downloads, and desktop wallpaper updates via bingwalls.com",
+  "type": "module",
+  "main": "bin/bingwalls-mcp.js",
+  "bin": {
+    "bingwalls-mcp": "./bin/bingwalls-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "start": "node ./bin/bingwalls-mcp.js",
+    "check": "node --check ./bin/bingwalls-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bing-wallpaper",
+    "4k-wallpaper",
+    "bingwalls",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://bingwalls.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bingwalls/bingwalls-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bingwalls/bingwalls-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  }
+}
