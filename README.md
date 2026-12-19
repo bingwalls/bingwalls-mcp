@@ -1,5 +1,7 @@
 # BingWalls MCP Server
 
+[![BingWalls MCP server](https://glama.ai/mcp/servers/bingwalls/bingwalls-mcp/badge)](https://glama.ai/mcp/servers/bingwalls/bingwalls-mcp)
+
 Official **Model Context Protocol (MCP)** server for **[BingWalls](https://bingwalls.com/)** — connect Claude Desktop, Cursor, VS Code Copilot, Antigravity, or ChatGPT to daily **4K Microsoft Bing Wallpapers**, background stories, and regional archives across **15 countries**.
 
 - 🌐 **Website:** [bingwalls.com](https://bingwalls.com/)
@@ -65,6 +67,15 @@ Run directly with `npx` from GitHub (Node.js 18+):
 ## Supported Regions (15)
 
 `en-US`, `en-GB`, `de-DE`, `fr-FR`, `ja-JP`, `en-IN`, `en-CA`, `en-AU`, `zh-CN`, `es-ES`, `it-IT`, `pt-BR`, `en-NZ`, `en-SG`, `en-WS`
+
+---
+
+## Glama Listing
+
+View this server on **[Glama](https://glama.ai/mcp/servers/bingwalls/bingwalls-mcp)** to:
+
+- Browse the server's tools and check its quality score
+- Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
